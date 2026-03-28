@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.DS_Store
+06-exports/*
+!06-exports/.gitkeep
+tmp/*
+!tmp/.gitkeep
+00-project-management/runtime/*
+!00-project-management/runtime/.gitkeep

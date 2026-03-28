@@ -1,0 +1,18 @@
+{
+  "project": "{{PROJECT_TITLE}}",
+  "genre": "{{GENRE}}",
+  "authorPenName": "{{AUTHOR_PEN_NAME}}",
+  "phase": "S0",
+  "phaseLabel": "筹备中",
+  "currentMainTask": "完成故事圣经初稿",
+  "nextWritingTask": "完善 STORY_BIBLE.md",
+  "authorityOrder": [
+    "user_latest_instruction",
+    "CURRENT_TRUTH.md",
+    "current-truth.json",
+    "WRITING_STATE.md",
+    "DECISION_LOG.md",
+    "BACKLOG.md",
+    "drafts_and_summaries"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "name": "mystery",
+  "displayName": "悬疑 / 推理",
+  "genreHint": "悬疑",
+  "description": "适合秘密链、调查、犯罪、推理、叙诡类长篇。",
+  "defaultUnitLabel": "章",
+  "defaultTone": "紧、冷、压迫感强",
+  "defaultVolumes": 3,
+  "defaultChapters": 32,
+  "realityLevelHint": "现实悬疑 / 架空悬疑 / 类型融合",
+  "specialRuleHint": "线索投放、信息差与误导必须可回查",
+  "storyBibleFocus": [
+    "谜面是什么，真正要查的又是什么",
+    "主角为什么非查不可",
+    "真相为什么不能轻易被说出来"
+  ],
+  "worldRulesFocus": [
+    "线索如何出现，谁有能力隐藏线索",
+    "调查路径和阻力链如何成立",
+    "误导与真相的比例如何控制"
+  ],
+  "voiceFocus": [
+    "不要让所有人都像在故意藏话",
+    "信息遮蔽必须服务人物，而不是纯技巧",
+    "悬疑感来自选择与代价，不只是拖答案"
+  ],
+  "outlineFocus": [
+    "每章至少推进一个认知变化",
+    "中段不能原地循环查同一件事",
+    "结尾回收要能回看成立"
+  ],
+  "commonRisks": [
+    "只有谜，没有人",
+    "为了误导而误导，回看不成立",
+    "最终答案只靠临门一脚新信息"
+  ]
+}

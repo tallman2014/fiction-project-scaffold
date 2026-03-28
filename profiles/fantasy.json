@@ -1,0 +1,37 @@
+{
+  "name": "fantasy",
+  "displayName": "奇幻 / 架空冒险",
+  "genreHint": "奇幻",
+  "description": "适合架空世界、成长冒险、王权 / 神话 / 能力体系叙事。",
+  "defaultUnitLabel": "章",
+  "defaultTone": "开阔、奇异、但必须自洽",
+  "defaultVolumes": 4,
+  "defaultChapters": 48,
+  "realityLevelHint": "完整架空 / 半架空奇幻",
+  "specialRuleHint": "世界规则、能力体系与地理政治必须一致",
+  "storyBibleFocus": [
+    "这世界最迷人的地方是什么",
+    "主角在这个世界里最格格不入的地方是什么",
+    "能力 / 魔法 / 神话背后的真正代价是什么"
+  ],
+  "worldRulesFocus": [
+    "能力体系边界",
+    "世界历史与势力结构",
+    "地理 / 交通 / 资源如何影响剧情"
+  ],
+  "voiceFocus": [
+    "不要让名词堆砌代替世界质感",
+    "设定解释应该服务冲突，不是抢戏",
+    "人物不能被世界观挤扁"
+  ],
+  "outlineFocus": [
+    "每阶段都要换一个层级的世界认识",
+    "中段要让世界规则反咬人物",
+    "终局要同时回收世界问题与人物问题"
+  ],
+  "commonRisks": [
+    "世界很大，故事很空",
+    "能力无代价，冲突失重",
+    "地图在走，人物没长"
+  ]
+}

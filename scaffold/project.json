@@ -1,0 +1,15 @@
+{
+  "projectTitle": "{{PROJECT_TITLE}}",
+  "penName": "{{AUTHOR_PEN_NAME}}",
+  "genre": "{{GENRE}}",
+  "profile": "{{PROFILE_NAME}}",
+  "unitLabel": "{{UNIT_LABEL}}",
+  "shortTag": "{{SHORT_TAG}}",
+  "researchMode": "off",
+  "draftDir": "05-manuscripts/drafts",
+  "summaryDir": "05-manuscripts/summaries",
+  "prepDir": "00-project-management/chapter-prep",
+  "exportsDir": "06-exports",
+  "chapterTitlePattern": "第{number_cn}{{UNIT_LABEL}} {title}",
+  "notes": "可按项目继续扩展字段，例如题材 profile、setting、tone、主角、卷数与总章数。"
+}

@@ -1,0 +1,37 @@
+{
+  "name": "wuxia",
+  "displayName": "武侠 / 江湖",
+  "genreHint": "武侠",
+  "description": "适合武侠、历史武侠、门派江湖、侠义与乱世叙事。",
+  "defaultUnitLabel": "回",
+  "defaultTone": "冷、稳、带旧气与后劲",
+  "defaultVolumes": 5,
+  "defaultChapters": 50,
+  "realityLevelHint": "历史 / 架空历史 / 半架空江湖",
+  "specialRuleHint": "武力、门派、权力与地理要自洽",
+  "storyBibleFocus": [
+    "主角在乱局中到底要守什么",
+    "侠义、秩序、自由、旧名之间谁在彼此冲撞",
+    "江湖线和现实权力线怎么咬住"
+  ],
+  "worldRulesFocus": [
+    "武力边界和代价",
+    "门派、朝堂、地方势力如何共存",
+    "行路、地理、消息传播是否可信"
+  ],
+  "voiceFocus": [
+    "人物说话不能全是一个古风腔",
+    "简写武，重写人和局",
+    "少解释侠义，多让人物选择显出价值"
+  ],
+  "outlineFocus": [
+    "每卷都要换局，不只是换地点",
+    "中段必须把私人身世拉到更大的秩序问题上",
+    "尾声不要写成廉价暖收"
+  ],
+  "commonRisks": [
+    "只有旧名词，没有活人",
+    "打斗太多，局面推进太少",
+    "江湖像背景布，现实代价不落地"
+  ]
+}
